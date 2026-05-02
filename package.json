@@ -1,0 +1,12 @@
+{
+  "name": "nexusai-chatbot",
+  "version": "1.0.0",
+  "description": "NexusAI — Final Year CSE Chatbot Project",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
