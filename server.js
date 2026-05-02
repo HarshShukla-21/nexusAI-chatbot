@@ -13,7 +13,7 @@ const app  = express();
 const PORT = 3000;
 
 // ---- YOUR GROQ API KEY (safe here, not exposed to browser) ----
-const GROQ_API_KEY = "gsk_xxxxxxxxx";
+const GROQ_API_KEY = process.env.GROQ_API_KEY;
 const GROQ_URL     = "https://api.groq.com/openai/v1/chat/completions";
 const MODEL        = "llama-3.3-70b-versatile";
 
